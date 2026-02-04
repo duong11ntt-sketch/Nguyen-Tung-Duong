@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>CLB Taekwondo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header style="background: #0044cc;">
+        <div class="container">
+            <h1>CLB TAEKWONDO</h1>
+            <nav><ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="nmc.html">NMC Media</a></li>
+                <li><a href="eclight.html">ECLight</a></li>
+                <li><a href="taekwondo.html" class="active">Taekwondo</a></li>
+            </ul></nav>
+        </div>
+    </header>
+    <div class="container page-content">
+        <img src="tkd-post.jpg" alt="Taekwondo Post" class="main-img">
+        <h2>Sức mạnh - Bản lĩnh - Kỷ luật</h2>
+        <p>Taekwondo mang đến môi trường rèn luyện thể chất tuyệt vời và tinh thần võ đạo cho các bạn võ sinh.</p>
+        <div class="activities-box">
+            <h3>Hoạt động nổi bật:</h3>
+            <p>🥋 Xem video những bài quyền và album ảnh luyện tập mới nhất tại đây:</p>
+            <br>
+            <a href="https://www.facebook.com/share/v/1DdvC9MjKH/" target="_blank" class="btn tkd-btn">Xem Video</a>
+            <a href="https://www.facebook.com/share/p/1C8pUhjgjS/" target="_blank" class="btn tkd-btn" style="margin-left:10px;">Xem Album Ảnh</a>
+        </div>
+    </div>
+<style>
+    :root {
+        --primary-blue: #0056b3;
+        --accent-red: #d9534f;
+        --dark-bg: #1a1a1a;
+        --text-light: #f4f4f4;
+    }
+
+    
+    body { scroll-behavior: smooth; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+    
+    .tkd-section { padding: 60px 20px; text-align: center; }
+    .tkd-title { font-size: 2.5rem; margin-bottom: 40px; color: var(--primary-blue); text-transform: uppercase; font-weight: bold; }
+
+   
+    .benefits-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .benefit-card { 
+        background: white; padding: 30px; border-radius: 15px; width: 250px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s;
+    }
+    .benefit-card:hover { transform: translateY(-10px); border-bottom: 5px solid var(--accent-red); }
+    .benefit-card i { font-size: 3rem; color: var(--primary-blue); margin-bottom: 15px; }
+
+    
+    .schedule-table { width: 100%; max-width: 900px; margin: 0 auto; border-collapse: collapse; overflow: hidden; border-radius: 10px; }
+    .schedule-table th { background: var(--primary-blue); color: white; padding: 15px; }
+    .schedule-table td { padding: 15px; border: 1px solid #ddd; background: #fff; }
+    .schedule-table tr:nth-child(even) td { background: #f9f9f9; }
+
+   
+    .coach-container { display: flex; justify-content: center; gap: 50px; flex-wrap: wrap; }
+    .coach-item img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 5px solid var(--primary-blue); }
+    .coach-info h3 { margin-top: 15px; color: #333; }
+
+  
+    .tkd-footer { background: var(--dark-bg); color: white; padding: 40px 20px; margin-top: 50px; }
+    .contact-info { display: flex; justify-content: space-around; flex-wrap: wrap; }
+  
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .animate { animation: fadeInUp 0.8s ease forwards; }
+</style>
+
+<section class="tkd-section animate">
+    <h2 class="tkd-title">Tại sao nên học Taekwondo?</h2>
+    <div class="benefits-container">
+        <div class="benefit-card">
+            <h3>Tự vệ</h3>
+            <p>Trang bị kỹ năng phản xạ và bảo vệ bản thân trong mọi tình huống nguy hiểm.</p>
+        </div>
+        <div class="benefit-card">
+            <h3>Sức khỏe</h3>
+            <p>Tăng cường độ dẻo dai, sức bền và hệ thống tim mạch cực kỳ hiệu quả.</p>
+        </div>
+        <div class="benefit-card">
+            <h3>Kỷ luật</h3>
+            <p>Rèn luyện ý chí kiên cường, sự tôn trọng và tính kỷ luật của người võ sĩ.</p>
+        </div>
+        <div class="benefit-card">
+            <h3>Tự tin</h3>
+            <p>Giúp bạn vượt qua nỗi sợ hãi và khẳng định bản lĩnh cá nhân.</p>
+        </div>
+    </div>
+</section>
+
+<section class="tkd-section" style="background: #f0f2f5;">
+    <h2 class="tkd-title">Lịch Tập Luyện</h2>
+    <table class="schedule-table">
+        <thead>
+            <tr>
+                <th>Thứ 2 - 4 - 6</th>
+                <th>Thứ 3 - 5 - 7</th>
+                <th>Chủ Nhật</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>17:30 - 19:00 (Cơ bản)</td>
+                <td>17:30 - 19:00 (Nâng cao)</td>
+                <td>08:00 - 10:00 (Giao lưu)</td>
+            </tr>
+            <tr>
+                <td>19:30 - 21:00 (Thi đấu)</td>
+                <td>19:30 - 21:00 (Quyền)</td>
+                <td>Nghỉ</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section class="tkd-section">
+    <h2 class="tkd-title">Đội Ngũ Huấn Luyện Viên</h2>
+    <div class="coach-container">
+        <div class="coach-item">
+            <img src="huy1.jpg" alt="HLV 1">
+            <h3>Thầy Lương Quang Huy</h3>
+            <p>Đẳng cấp:Học sinh 12A2</p>
+        </div>
+        <div class="coach-item">
+            <img src="hang1.jpg" alt="HLV 2">
+            <h3>Cô Hằng</h3>
+            <p>Đẳng cấp:GV thể dục</p>
+        </div>
+    </div>
+</section>
+
+<footer class="tkd-footer">
+    <div class="contact-info">
+        <div>
+            <h3>LIÊN HỆ</h3>
+            <p>📍 Địa chỉ: Sân vận động trường PTDTNT THPT Lào Cai</p>
+            <p>📞 Hotline: 0876648638</p>
+            <p>🌐 Facebook: fb.com/clbtaekwondo</p>
+        </div>
+        <div>
+            <h3>ĐĂNG KÝ NGAY</h3>
+            <p>HÃY TỚI ĐÂY ĐỂ KHẲNG ĐỊNH MÌNh</p>
+            <button style="padding: 10px 20px; background: var(--accent-red); color: white; border: none; border-radius: 5px; cursor: pointer;">Đăng Ký Thử Miễn Phí</button>
+        </div>
+    </div>
+    <hr style="margin: 30px 0; border: 0.5px solid #444;">
+    <p style="text-align: center; font-size: 0.8rem;">© 2024 CLB Taekwondo NMC Media. All rights reserved.</p>
+</footer>
+</body>
+</html>

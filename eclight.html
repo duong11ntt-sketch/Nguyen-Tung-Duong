@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>ECLight English Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header style="background: #89CFF0;">
+        <div class="container">
+            <h1>ECLIGHT ENGLISH CLUB</h1>
+            <nav><ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="nmc.html">NMC Media</a></li>
+                <li><a href="eclight.html" class="active">ECLight</a></li>
+                <li><a href="taekwondo.html">Taekwondo</a></li>
+            </ul></nav>
+        </div>
+    </header>
+    <div class="container page-content">
+        <img src="ecl-post.jpg" alt="ECLight Post" class="main-img">
+        <h2>"Where words bloom and hearts connect"</h2>
+        <p>ECLight là sân chơi giúp các bạn học sinh tự tin hơn trong giao tiếp tiếng Anh và phát triển các kỹ năng mềm.</p>
+        <div class="activities-box">
+            <h3>Tin tức Gen 1:</h3>
+            <p>✨ Cùng chào đón những gương mặt trẻ đầy nhiệt huyết của thế hệ đầu tiên.</p>
+            <br>
+            <a href="https://www.facebook.com/share/p/1C3oQGMRqp/" target="_blank" class="btn ecl-btn">Xem chi tiết bài viết</a>
+        </div>
+    </div>
+<style>
+    :root {
+        --eclight-blue: #4db2ec;
+        --eclight-dark: #2c3e50;
+        --soft-gray: #f8f9fa;
+        --white: #ffffff;
+    }
+
+   
+    .ec-section { padding: 80px 10% ; font-family: 'Montserrat', sans-serif; line-height: 1.6; }
+    .ec-title { text-align: center; color: var(--eclight-blue); font-size: 2.2rem; margin-bottom: 50px; text-transform: uppercase; font-weight: 800; letter-spacing: 2px; }
+
+    /* 1. Hoạt động chính - Grid Layout */
+    .activity-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+    .activity-card { 
+        background: var(--white); border-radius: 20px; padding: 40px; 
+        box-shadow: 0 15px 35px rgba(0,0,0,0.05); transition: 0.4s; border: 1px solid #eee;
+    }
+    .activity-card:hover { transform: translateY(-15px); border-color: var(--eclight-blue); box-shadow: 0 20px 40px rgba(77,178,236,0.2); }
+    .activity-icon { font-size: 40px; margin-bottom: 20px; display: block; }
+
+   
+    .timeline { position: relative; max-width: 800px; margin: 0 auto; }
+    .timeline::after { content: ''; position: absolute; width: 4px; background: var(--eclight-blue); top: 0; bottom: 0; left: 50%; margin-left: -2px; }
+    .timeline-item { padding: 10px 40px; position: relative; width: 50%; box-sizing: border-box; }
+    .timeline-item.left { left: 0; text-align: right; }
+    .timeline-item.right { left: 50%; }
+    .timeline-dot { position: absolute; width: 20px; height: 20px; right: -10px; background: var(--white); border: 4px solid var(--eclight-blue); border-radius: 50%; top: 15px; z-index: 1; }
+    .right .timeline-dot { left: -10px; }
+
+    .stats-bar { background: var(--eclight-blue); color: white; display: flex; justify-content: space-around; padding: 50px; text-align: center; margin-top: 50px; border-radius: 30px; }
+    .stat-item h2 { font-size: 3rem; margin-bottom: 5px; }
+
+  
+    .join-btn {
+        display: block; width: fit-content; margin: 40px auto; padding: 15px 40px;
+        background: linear-gradient(45deg, #4db2ec, #2980b9); color: white;
+        text-decoration: none; border-radius: 50px; font-weight: bold;
+        box-shadow: 0 10px 20px rgba(77,178,236,0.3); transition: 0.3s;
+    }
+    .join-btn:hover { transform: scale(1.1); box-shadow: 0 15px 25px rgba(77,178,236,0.5); }
+</style>
+
+<section class="ec-section">
+    <h2 class="ec-title">What we do at ECLight</h2>
+    <div class="activity-grid">
+        <div class="activity-card">
+            <span class="activity-icon">🗣️</span>
+            <h3>Speaking Workshop</h3>
+            <p>Môi trường giao tiếp 100% tiếng Anh giúp xóa tan nỗi sợ hãi khi đứng trước đám đông.</p>
+        </div>
+        <div class="activity-card">
+            <span class="activity-icon">💡</span>
+            <h3>Creative Projects</h3>
+            <p>Tổ chức các sự kiện, cuộc thi tiếng Anh và các dự án truyền thông sáng tạo cho học sinh.</p>
+        </div>
+        <div class="activity-card">
+            <span class="activity-icon">🤝</span>
+            <h3>Soft Skills</h3>
+            <p>Không chỉ là tiếng Anh, chúng mình cùng nhau luyện tập tư duy phản biện và làm việc nhóm.</p>
+        </div>
+    </div>
+</section>
+
+<section class="ec-section" style="background-color: var(--soft-gray);">
+    <h2 class="ec-title">Hành trình Gen 1</h2>
+    <div class="timeline">
+        <div class="timeline-item left">
+            <div class="timeline-dot"></div>
+            <h4>Tháng 09/2025</h4>
+            <p>Đặt những viên gạch đầu tiên, thành lập đội ngũ Core Team.</p>
+        </div>
+        <div class="timeline-item right">
+            <div class="timeline-dot"></div>
+            <h4>Tháng 10/2025</h4>
+            <p>Sự kiện Launching "Hello Gen 1" thu hút hơn 200 đơn đăng ký.</p>
+        </div>
+        <div class="timeline-item left">
+            <div class="timeline-dot"></div>
+            <h4>Tháng 12/2025</h4>
+            <p>Workshop "English for Future" phối hợp cùng các chuyên gia.</p>
+        </div>
+    </div>
+</section>
+
+<section class="ec-section">
+    <div class="stats-bar">
+        <div class="stat-item">
+            <h2>50+</h2>
+            <p>Thành viên nhiệt huyết</p>
+        </div>
+        <div class="stat-item">
+            <h2>10+</h2>
+            <p>Sự kiện đã tổ chức</p>
+        </div>
+        <div class="stat-item">
+            <h2>500+</h2>
+            <p>Học sinh tiếp cận</p>
+        </div>
+    </div>
+</section>
+
+<section class="ec-section" style="text-align: center;">
+    <h2 style="color: var(--eclight-dark);">Bạn đã sẵn sàng để "Tỏa sáng"?</h2>
+    <p>Đừng bỏ lỡ cơ hội trở thành một phần của đại gia đình ECLight ngay hôm nay.</p>
+    <a href="#" class="join-btn">ĐĂNG KÝ THAM GIA NGAY</a>
+</section>
+
+<footer style="background: var(--eclight-dark); color: white; padding: 40px; text-align: center;">
+    <p><b>ECLIGHT ENGLISH CLUB - "Where words bloom and hearts connect"</b></p>
+    <p>Địa chỉ: Trường PTDTNT THPT Lào Cai</p>
+    <div style="margin-top: 20px;">
+        <a href="#" style="color: white; margin: 0 10px;">Facebook</a> | 
+        <a href="#" style="color: white; margin: 0 10px;">TikTok</a> | 
+        <a href="#" style="color: white; margin: 0 10px;">Email</a>
+    </div>
+</footer>
+</body>
+</html>
